@@ -5,6 +5,8 @@ My research journey from an ISEF 2022 attention-monitoring project to ongoing re
 
 ***Keyword:** `Computer Vision` · `Statistics` · `Physiological Signals` · `Time-Series Forecasting` · `Uncertainty` · `Personalized AI`*
 
+<br>
+
 ## About This Repository
 
 I started this research journey in high school. During online classes, I noticed that students sometimes lost focus or became sleepy. I wanted to see whether a computer could recognize signs of these changes through a camera. I built an attention and drowsiness monitoring program and presented it at ISEF 2022.
