@@ -3,7 +3,7 @@ My research journey from an ISEF 2022 attention-monitoring project to ongoing re
 
 > How my ISEF 2022 project led me to study early driver drowsiness forecasting
 
-* **Keyword:** `Computer Vision` · `Statistics` · `Physiological Signals` · `Time-Series Forecasting` · `Uncertainty` · `Personalized AI`*
+**Keyword:** `Computer Vision` · `Statistics` · `Physiological Signals` · `Time-Series Forecasting` · `Uncertainty` · `Personalized AI`*
 
 ## About This Repository
 
