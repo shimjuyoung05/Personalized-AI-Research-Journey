@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="600" viewBox="0 0 1200 600"
+     role="img" aria-labelledby="title-en desc-en"
+     preserveAspectRatio="xMidYMid meet">
+  <title id="title-en">Current research concept</title>
+  <desc id="desc-en">A high-level concept diagram in which vision cues and physiological signals are considered together, signal reliability and uncertainty are represented, and a possible future increase in driver drowsiness risk is forecast.</desc>
+
+  <defs>
+    <filter id="shadow-en" x="-12%" y="-15%" width="124%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#17324D" flood-opacity="0.11"/>
+    </filter>
+    <marker id="arrow-en" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#879FB2"/>
+    </marker>
+    <style>
+      .heading { font: 700 31px Arial, "Helvetica Neue", sans-serif; fill: #17324D; text-anchor: middle; }
+      .subheading { font: 400 16px Arial, "Helvetica Neue", sans-serif; fill: #5D7182; text-anchor: middle; }
+      .group-label { font: 700 12px Arial, "Helvetica Neue", sans-serif; fill: #5B7183; letter-spacing: 1.4px; text-anchor: middle; }
+      .node-title { font: 700 21px Arial, "Helvetica Neue", sans-serif; fill: #17324D; text-anchor: middle; }
+      .node-body { font: 400 15px Arial, "Helvetica Neue", sans-serif; fill: #526979; text-anchor: middle; }
+      .initial { font: 700 18px Arial, "Helvetica Neue", sans-serif; fill: #FFFFFF; text-anchor: middle; dominant-baseline: middle; }
+      .step-label { font: 700 11px Arial, "Helvetica Neue", sans-serif; letter-spacing: 1.1px; text-anchor: middle; }
+      .footer { font: 600 14px Arial, "Helvetica Neue", sans-serif; fill: #496174; text-anchor: middle; }
+      .boundary { font: 400 12px Arial, "Helvetica Neue", sans-serif; fill: #667B8B; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="600" rx="24" fill="#F7FAFC"/>
+
+  <text class="heading" x="600" y="52">Current Research Concept</text>
+  <text class="subheading" x="600" y="84">High-level view of uncertainty-aware, multimodal forecasting</text>
+
+  <text class="group-label" x="190" y="137">COMPLEMENTARY SIGNALS</text>
+  <text class="group-label" x="585" y="137">EVIDENCE INTERPRETATION</text>
+  <text class="group-label" x="1000" y="137">FORECAST</text>
+
+  <g filter="url(#shadow-en)">
+    <rect x="48" y="162" width="284" height="142" rx="17" fill="#FFFFFF"/>
+    <rect x="48" y="162" width="7" height="142" rx="3.5" fill="#4F86A6"/>
+    <circle cx="96" cy="211" r="23" fill="#4F86A6"/>
+    <text class="initial" x="96" y="211">V</text>
+    <text class="node-title" x="205" y="205">Vision cues</text>
+    <text class="node-body" x="205" y="239">
+      <tspan x="205">Observable changes around</tspan>
+      <tspan x="205" dy="21">the eyes, mouth, and head</tspan>
+    </text>
+    <rect x="148" y="271" width="114" height="24" rx="12" fill="#E7F1F6"/>
+    <text class="step-label" x="205" y="288" fill="#3D718E">OBSERVABLE</text>
+  </g>
+
+  <g filter="url(#shadow-en)">
+    <rect x="48" y="326" width="284" height="142" rx="17" fill="#FFFFFF"/>
+    <rect x="48" y="326" width="7" height="142" rx="3.5" fill="#278F83"/>
+    <circle cx="96" cy="375" r="23" fill="#278F83"/>
+    <text class="initial" x="96" y="375">P</text>
+    <text class="node-title" x="205" y="358">
+      <tspan x="205">Physiological</tspan>
+      <tspan x="205" dy="24">signals</tspan>
+    </text>
+    <text class="node-body" x="205" y="411">
+      <tspan x="205">Internal changes that may</tspan>
+      <tspan x="205" dy="21">not yet be visually obvious</tspan>
+    </text>
+    <rect x="148" y="439" width="114" height="24" rx="12" fill="#E3F3F0"/>
+    <text class="step-label" x="205" y="456" fill="#1F776D">INTERNAL</text>
+  </g>
+
+  <path d="M332 233 H373 Q397 233 397 257 V291 Q397 315 421 315 H449"
+        fill="none" stroke="#879FB2" stroke-width="3" marker-end="url(#arrow-en)"/>
+  <path d="M332 397 H373 Q397 397 397 373 V339 Q397 315 421 315 H449"
+        fill="none" stroke="#879FB2" stroke-width="3" marker-end="url(#arrow-en)"/>
+
+  <g filter="url(#shadow-en)">
+    <rect x="456" y="190" width="306" height="260" rx="19" fill="#FFFFFF" stroke="#C8C2E2" stroke-width="2"/>
+    <rect x="456" y="190" width="306" height="9" rx="4.5" fill="#7A6FA8"/>
+    <circle cx="609" cy="244" r="27" fill="#7A6FA8"/>
+    <text class="initial" x="609" y="244">?</text>
+    <text class="node-title" x="609" y="299">
+      <tspan x="609">Reliability &amp;</tspan>
+      <tspan x="609" dy="26">uncertainty awareness</tspan>
+    </text>
+    <line x1="520" y1="346" x2="698" y2="346" stroke="#DED9EC" stroke-width="2"/>
+    <text class="node-body" x="609" y="375">
+      <tspan x="609">Consider changing signal quality</tspan>
+      <tspan x="609" dy="21">without treating every input</tspan>
+      <tspan x="609" dy="21">as equally trustworthy</tspan>
+    </text>
+  </g>
+
+  <line x1="762" y1="315" x2="839" y2="315" stroke="#879FB2" stroke-width="3" marker-end="url(#arrow-en)"/>
+
+  <g filter="url(#shadow-en)">
+    <rect x="846" y="200" width="306" height="230" rx="19" fill="#FFFFFF" stroke="#9BC6EC" stroke-width="2"/>
+    <rect x="846" y="200" width="306" height="9" rx="4.5" fill="#1967B3"/>
+    <circle cx="999" cy="252" r="27" fill="#1967B3"/>
+    <text class="initial" x="999" y="252">F</text>
+    <text class="node-title" x="999" y="307">
+      <tspan x="999">Future-state</tspan>
+      <tspan x="999" dy="26">forecasting</tspan>
+    </text>
+    <line x1="910" y1="354" x2="1088" y2="354" stroke="#D8E6F2" stroke-width="2"/>
+    <text class="node-body" x="999" y="384">Possible increase in drowsiness risk</text>
+  </g>
+
+  <rect x="295" y="498" width="610" height="38" rx="19" fill="#EAF0F5"/>
+  <text class="footer" x="600" y="523">When evidence is unreliable, interpretation should remain conservative.</text>
+  <text class="boundary" x="600" y="570">Conceptual overview — not a model architecture, performance result, or deployment claim</text>
+</svg>

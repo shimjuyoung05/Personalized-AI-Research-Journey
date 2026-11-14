@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="520" viewBox="0 0 1200 520"
+     role="img" aria-labelledby="title-en desc-en"
+     preserveAspectRatio="xMidYMid meet">
+  <title id="title-en">Research journey overview</title>
+  <desc id="desc-en">A five-stage research journey from an online-class concentration problem, through an ISEF prototype and reflection on its limitations, to statistics-based personalization and current research on early drowsiness forecasting.</desc>
+
+  <defs>
+    <filter id="shadow-en" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#17324D" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow-en" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8FA6B8"/>
+    </marker>
+    <style>
+      .heading { font: 700 30px Arial, "Helvetica Neue", sans-serif; fill: #17324D; }
+      .subheading { font: 400 16px Arial, "Helvetica Neue", sans-serif; fill: #5D7182; }
+      .step { font: 700 15px Arial, "Helvetica Neue", sans-serif; fill: #FFFFFF; text-anchor: middle; dominant-baseline: middle; }
+      .card-title { font: 700 20px Arial, "Helvetica Neue", sans-serif; fill: #17324D; text-anchor: middle; }
+      .card-body { font: 400 15px Arial, "Helvetica Neue", sans-serif; fill: #526979; text-anchor: middle; }
+      .tag { font: 700 11px Arial, "Helvetica Neue", sans-serif; letter-spacing: 1.3px; text-anchor: middle; }
+      .footer { font: 600 14px Arial, "Helvetica Neue", sans-serif; fill: #496174; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="520" rx="24" fill="#F7FAFC"/>
+  <text class="heading" x="600" y="50" text-anchor="middle">From a practical problem to a better research question</text>
+  <text class="subheading" x="600" y="82" text-anchor="middle">A research journey shaped by building, reflection, and evidence</text>
+
+  <line x1="134" y1="139" x2="350" y2="139" stroke="#8FA6B8" stroke-width="3" marker-end="url(#arrow-en)"/>
+  <line x1="372" y1="139" x2="588" y2="139" stroke="#8FA6B8" stroke-width="3" marker-end="url(#arrow-en)"/>
+  <line x1="610" y1="139" x2="826" y2="139" stroke="#8FA6B8" stroke-width="3" marker-end="url(#arrow-en)"/>
+  <line x1="848" y1="139" x2="1064" y2="139" stroke="#8FA6B8" stroke-width="3" marker-end="url(#arrow-en)"/>
+
+  <circle cx="124" cy="139" r="20" fill="#627D98"/>
+  <circle cx="362" cy="139" r="20" fill="#4F86A6"/>
+  <circle cx="600" cy="139" r="20" fill="#7A6FA8"/>
+  <circle cx="838" cy="139" r="20" fill="#278F83"/>
+  <circle cx="1076" cy="139" r="22" fill="#1967B3"/>
+  <text class="step" x="124" y="139">1</text>
+  <text class="step" x="362" y="139">2</text>
+  <text class="step" x="600" y="139">3</text>
+  <text class="step" x="838" y="139">4</text>
+  <text class="step" x="1076" y="139">5</text>
+
+  <g filter="url(#shadow-en)">
+    <rect x="20" y="178" width="208" height="252" rx="16" fill="#FFFFFF"/>
+    <rect x="20" y="178" width="208" height="8" rx="4" fill="#627D98"/>
+    <text class="card-title" x="124" y="226">
+      <tspan x="124">Problem</tspan><tspan x="124" dy="25">noticed</tspan>
+    </text>
+    <line x1="68" y1="272" x2="180" y2="272" stroke="#DDE6EC" stroke-width="2"/>
+    <text class="card-body" x="124" y="308">
+      <tspan x="124">Concentration during</tspan><tspan x="124" dy="22">online classes</tspan>
+    </text>
+    <rect x="71" y="376" width="106" height="28" rx="14" fill="#EAF0F5"/>
+    <text class="tag" x="124" y="395" fill="#4F687D">OBSERVE</text>
+  </g>
+
+  <g filter="url(#shadow-en)">
+    <rect x="258" y="178" width="208" height="252" rx="16" fill="#FFFFFF"/>
+    <rect x="258" y="178" width="208" height="8" rx="4" fill="#4F86A6"/>
+    <text class="card-title" x="362" y="226">
+      <tspan x="362">ISEF 2022</tspan><tspan x="362" dy="25">prototype</tspan>
+    </text>
+    <line x1="306" y1="272" x2="418" y2="272" stroke="#DDE6EC" stroke-width="2"/>
+    <text class="card-body" x="362" y="308">
+      <tspan x="362">Vision-based, real-time</tspan><tspan x="362" dy="22">monitoring system</tspan>
+    </text>
+    <rect x="309" y="376" width="106" height="28" rx="14" fill="#E7F1F6"/>
+    <text class="tag" x="362" y="395" fill="#3D718E">BUILD</text>
+  </g>
+
+  <g filter="url(#shadow-en)">
+    <rect x="496" y="178" width="208" height="252" rx="16" fill="#FFFFFF"/>
+    <rect x="496" y="178" width="208" height="8" rx="4" fill="#7A6FA8"/>
+    <text class="card-title" x="600" y="226">
+      <tspan x="600">Limitations</tspan><tspan x="600" dy="25">discovered</tspan>
+    </text>
+    <line x1="544" y1="272" x2="656" y2="272" stroke="#DDE6EC" stroke-width="2"/>
+    <text class="card-body" x="600" y="297">
+      <tspan x="600">Indirect proxies</tspan><tspan x="600" dy="22">Fixed rules</tspan><tspan x="600" dy="22">Limited generalization</tspan>
+    </text>
+    <rect x="547" y="376" width="106" height="28" rx="14" fill="#EFECF7"/>
+    <text class="tag" x="600" y="395" fill="#665B95">REFLECT</text>
+  </g>
+
+  <g filter="url(#shadow-en)">
+    <rect x="734" y="178" width="208" height="252" rx="16" fill="#FFFFFF"/>
+    <rect x="734" y="178" width="208" height="8" rx="4" fill="#278F83"/>
+    <text class="card-title" x="838" y="226">
+      <tspan x="838">Statistics &amp;</tspan><tspan x="838" dy="25">personalization</tspan>
+    </text>
+    <line x1="782" y1="272" x2="894" y2="272" stroke="#DDE6EC" stroke-width="2"/>
+    <text class="card-body" x="838" y="297">
+      <tspan x="838">Individual baselines</tspan><tspan x="838" dy="22">Natural variability</tspan><tspan x="838" dy="22">Uncertainty</tspan>
+    </text>
+    <rect x="785" y="376" width="106" height="28" rx="14" fill="#E3F3F0"/>
+    <text class="tag" x="838" y="395" fill="#1F776D">REFINE</text>
+  </g>
+
+  <g filter="url(#shadow-en)">
+    <rect x="972" y="178" width="208" height="252" rx="16" fill="#FFFFFF" stroke="#9BC6EC" stroke-width="2"/>
+    <rect x="972" y="178" width="208" height="8" rx="4" fill="#1967B3"/>
+    <text class="card-title" x="1076" y="226">
+      <tspan x="1076">Current</tspan><tspan x="1076" dy="25">research</tspan>
+    </text>
+    <line x1="1020" y1="272" x2="1132" y2="272" stroke="#DDE6EC" stroke-width="2"/>
+    <text class="card-body" x="1076" y="308">
+      <tspan x="1076">Early forecasting of</tspan><tspan x="1076" dy="22">driver drowsiness</tspan>
+    </text>
+    <rect x="1023" y="376" width="106" height="28" rx="14" fill="#E6F1FB"/>
+    <text class="tag" x="1076" y="395" fill="#175D9E">FORECAST</text>
+  </g>
+
+  <text class="footer" x="600" y="478">Build → reflect → test → refine</text>
+</svg>
