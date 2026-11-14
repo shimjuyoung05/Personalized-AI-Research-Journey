@@ -1,6 +1,6 @@
 # Project Status
 
-[Korean](./PROJECT_STATUS_KO.md) · [Back to README](./README.md)
+[Back to README](./README.md)
 
 **Last updated:** August 30, 2026
 
