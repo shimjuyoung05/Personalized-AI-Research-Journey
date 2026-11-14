@@ -31,7 +31,7 @@ This repository shares my research journey and the questions guiding my work. It
 
 ## Starting Point: ISEF 2022
 
-![ISEF 2022 Quad Chart](./assets/images/isef-2022-quad-chart.jpg)
+![ISEF 2022 Quad Chart](./assets/images/ISEF%202022%20Quad%20Chart.jpg)
 
 During the COVID-19 pandemic, many students attended classes online. I noticed that it could be hard to stay focused in front of a screen. I wanted to build a tool that could recognize visible signs of lost attention or sleepiness.
 
