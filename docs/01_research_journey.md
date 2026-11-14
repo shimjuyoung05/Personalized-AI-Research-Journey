@@ -13,7 +13,7 @@ At first, I saw this mainly as a programming problem. I wanted to study faces th
 
 I presented my project, **“Program Development to Check Students' Concentration During Online Class,”** at the 2022 International Science and Engineering Fair (ISEF).
 
-![ISEF 2022 Quad Chart](./assets/images/isef-2022-quad-chart.jpg)
+![ISEF 2022 Quad Chart](../assets/images/isef-2022-quad-chart.jpg)
 
 My program used a laptop webcam and Python tools to study facial behavior. It used **computer vision**, which means using software to examine images. I connected several parts:
 
